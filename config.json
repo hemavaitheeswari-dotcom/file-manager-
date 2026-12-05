@@ -1,0 +1,105 @@
+{
+  "source_dir": "C:/Users/YourName/Downloads/files",
+  "destination_dir": "",
+  "organize_by": "date",
+  "date_source": "smart",
+  "recursive": false,
+  "watch_interval_seconds": 5,
+  "min_file_age_seconds": 3,
+  "conflict_strategy": "rename",
+  "file_types": {
+    "Images": [
+      ".jpg",
+      ".jpeg",
+      ".png",
+      ".gif",
+      ".bmp",
+      ".webp",
+      ".tiff",
+      ".heic"
+    ],
+    "Documents": [
+      ".doc",
+      ".docx",
+      ".odt",
+      ".rtf",
+      ".txt",
+      ".md"
+    ],
+    "PDFs": [
+      ".pdf"
+    ],
+    "Spreadsheets": [
+      ".xls",
+      ".xlsx",
+      ".csv",
+      ".ods"
+    ],
+    "Presentations": [
+      ".ppt",
+      ".pptx",
+      ".odp"
+    ],
+    "Videos": [
+      ".mp4",
+      ".mkv",
+      ".mov",
+      ".avi",
+      ".wmv",
+      ".webm"
+    ],
+    "Audio": [
+      ".mp3",
+      ".wav",
+      ".aac",
+      ".flac",
+      ".ogg",
+      ".m4a"
+    ],
+    "Archives": [
+      ".zip",
+      ".rar",
+      ".7z",
+      ".tar",
+      ".gz"
+    ],
+    "Code": [
+      ".py",
+      ".cpp",
+      ".c",
+      ".java",
+      ".js",
+      ".html",
+      ".css",
+      ".php",
+      ".sql"
+    ],
+    "Executables": [
+      ".exe",
+      ".msi",
+      ".bat",
+      ".sh",
+      ".app"
+    ]
+  },
+  "custom_rules": [
+    {
+      "match": {
+        "extension": [
+          ".pdf"
+        ],
+        "name_contains": "invoice"
+      },
+      "destination": "Important/Invoices/{year}/{month}"
+    }
+  ],
+  "ignore_patterns": [
+    ".crdownload",
+    "*.crdownload",
+    "*.part",
+    "*.tmp",
+    "*.download",
+    ".DS_Store",
+    "desktop.ini"
+  ]
+}

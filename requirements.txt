@@ -1,0 +1,4 @@
+Pillow>=10.0.0
+PyMuPDF>=1.23.0
+Send2Trash>=1.8.0
+plyer>=2.1.0
